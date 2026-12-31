@@ -11,7 +11,9 @@
   #fw{position:fixed;inset:0;width:100%;height:100%;z-index:1}
   header{position:fixed;top:0;left:0;right:0;z-index:3;padding:16px;font-size:clamp(22px,5vw,34px);font-weight:900;text-align:center;color:#ffd700;text-shadow:0 0 18px rgba(255,215,0,.8)}
   body.pink header{color:#ffb6d9;text-shadow:0 0 18px rgba(255,105,180,.9)}
-  main{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:90px 16px 30px}
+  footer{position:fixed;bottom:0;left:0;right:0;z-index:3;padding:16px;font-size:clamp(15px,4vw,19px);font-weight:800;text-align:center;color:#ffd700;text-shadow:0 0 14px rgba(255,215,0,.8)}
+  body.pink footer{color:#ffb6d9;text-shadow:0 0 14px rgba(255,105,180,.9)}
+  main{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:90px 16px 60px}
   .card{width:min(560px,100%);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);border-radius:28px;padding:34px 24px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45)}
   .emoji{font-size:54px;animation:bounce 1.2s infinite alternate}
   @keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-12px)}}
@@ -39,21 +41,22 @@
 <main>
   <section class="card" id="start">
     <div class="emoji">🎆✨🎉</div>
-    <h1>Naya Saal Aa Gaya!</h1>
-    <p>Apna naam likho aur New Year ka surprise dekho — aatishbaazi ke saath!</p>
-    <input id="name" type="text" placeholder="Apna naam likho..." autocomplete="name">
-    <button id="go">Surprise Dekho 🎇</button>
+    <h1>Ek Surprise Hai!</h1>
+    <p>Apna naam likho, phir dekho aatishbaazi ke saath tumhare liye khaas New Year wish khulegi ✨</p>
+    <input id="name" type="text" placeholder="Tumhara naam..." autocomplete="name">
+    <button id="go">🎆 Surprise Kholo</button>
     <div class="err" id="err"></div>
   </section>
   <section class="card" id="wish">
     <div class="emoji">🥳🎆</div>
-    <div class="year">2027</div>
     <h1 id="wishTitle">Happy New Year!</h1>
+    <div class="year">2027</div>
     <p class="msg" id="wishMsg"></p>
     <div class="hearts" id="hearts"></div>
-    <p class="hint">Screen par kahin bhi tap / click karo — aatishbaazi chalegi! 🎇</p>
+    <p class="hint">Screen par kahin bhi tap karo — aur aatishbaazi hogi! 🎆</p>
   </section>
 </main>
+<footer>Made by Raj</footer>
 <script>
 const canvas=document.getElementById('fw'),ctx=canvas.getContext('2d');
 let W,H,particles=[],rockets=[];
@@ -85,7 +88,7 @@ function showWish(){
     document.getElementById('wishMsg').textContent='Avni, tumhare liye naya saal gulabon jaisa khile — har din pink, har pal khaas. Happy New Year! 🌸💗';
     document.getElementById('hearts').textContent='💖💗💓💞💕';
   }else{
-    document.getElementById('wishTitle').textContent='Happy New Year, '+name+'! 🎉';
+    document.getElementById('wishTitle').textContent='Happy New Year, '+name+'!';
     document.getElementById('wishMsg').textContent='Happy New Year bhai, naya saal mast jaaye, jo socha na ho paye 😂';
     document.getElementById('hearts').textContent='🎆🎇✨🥳';
   }
