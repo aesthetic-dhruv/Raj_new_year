@@ -5,96 +5,94 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Raj New Year — Happy New Year 2027</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,Arial,sans-serif}
-body{min-height:100vh;overflow:hidden;background:radial-gradient(ellipse at bottom,#1b2735 0%,#090a0f 70%);color:#fff;text-align:center}
-body.pink{background:radial-gradient(ellipse at bottom,#5c1031 0%,#2a0716 70%)}
-#fw{position:fixed;inset:0;width:100%;height:100%;z-index:1}
-header{position:fixed;top:0;left:0;right:0;z-index:3;padding:16px;font-size:clamp(22px,5vw,34px);font-weight:900;letter-spacing:1px;color:#ffd700;text-shadow:0 0 18px rgba(255,215,0,.8)}
-body.pink header{color:#ffb6d9;text-shadow:0 0 18px rgba(255,105,180,.9)}
-footer{position:fixed;bottom:0;left:0;right:0;z-index:3;padding:14px;font-size:16px;font-weight:700;color:#ffd700;text-shadow:0 0 12px rgba(255,215,0,.7)}
-main{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:84px 18px 70px}
-.card{width:min(560px,100%);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);border-radius:28px;padding:34px 24px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
-.emoji{font-size:54px;animation:bounce 1.2s infinite alternate}
-@keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-12px)}}
-h1{font-size:clamp(30px,7vw,52px);line-height:1.15;margin:12px 0;background:linear-gradient(90deg,#ffd700,#ff69b4,#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
-body.pink h1{background:linear-gradient(90deg,#fff,#ffb6d9,#ff69b4,#ff1493);-webkit-background-clip:text;background-clip:text}
-p{font-size:clamp(17px,4vw,21px);line-height:1.55;color:#f5f5f5}
-input{width:100%;margin:22px 0 14px;padding:15px 18px;border:none;border-radius:999px;font-size:19px;text-align:center;outline:none}
-input:focus{box-shadow:0 0 0 4px rgba(255,215,0,.7)}
-button{width:100%;padding:15px;border:none;border-radius:999px;font-size:19px;font-weight:800;cursor:pointer;color:#221100;background:linear-gradient(90deg,#ffd700,#ffb300);transition:transform .15s}
-button:hover{transform:scale(1.03)}
-body.pink button{color:#fff;background:linear-gradient(90deg,#ff69b4,#ff1493);box-shadow:0 8px 24px rgba(255,20,147,.45)}
-#wish{display:none;animation:pop .7s ease both}
-@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
-.year{font-size:clamp(56px,14vw,96px);font-weight:900;color:#ffd700;text-shadow:0 0 30px rgba(255,215,0,.9)}
-body.pink .year{color:#ff8fc7;text-shadow:0 0 30px rgba(255,105,180,1)}
-.msg{margin-top:16px;font-size:clamp(19px,4.5vw,24px);font-weight:600}
-.hint{margin-top:18px;font-size:14px;opacity:.85}
-.err{color:#ff9aa5;min-height:22px;margin-top:10px;font-weight:700}
-.hearts{font-size:30px;letter-spacing:6px;margin-top:12px}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,Arial,sans-serif}
+  body{min-height:100vh;overflow:hidden;background:radial-gradient(ellipse at bottom,#1b2735 0%,#090a0f 70%);color:#fff}
+  body.pink{background:radial-gradient(ellipse at bottom,#5c1031 0%,#2a0716 70%)}
+  #fw{position:fixed;inset:0;width:100%;height:100%;z-index:1}
+  header{position:fixed;top:0;left:0;right:0;z-index:3;padding:16px;font-size:clamp(22px,5vw,34px);font-weight:900;text-align:center;color:#ffd700;text-shadow:0 0 18px rgba(255,215,0,.8)}
+  body.pink header{color:#ffb6d9;text-shadow:0 0 18px rgba(255,105,180,.9)}
+  main{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:90px 16px 30px}
+  .card{width:min(560px,100%);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);border-radius:28px;padding:34px 24px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .emoji{font-size:54px;animation:bounce 1.2s infinite alternate}
+  @keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+  h1{font-size:clamp(30px,7vw,52px);line-height:1.15;margin:12px 0;background:linear-gradient(90deg,#ffd700,#ff8c00,#ff1493,#00e5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  body.pink h1{background:linear-gradient(90deg,#fff,#ffb6d9,#ff69b4,#ff1493);-webkit-background-clip:text;background-clip:text}
+  p{font-size:clamp(17px,4vw,21px);line-height:1.55;color:#f5f5f5}
+  input{width:100%;margin:22px 0 14px;padding:15px 18px;border:none;border-radius:999px;font-size:19px;text-align:center;outline:none}
+  input:focus{box-shadow:0 0 0 4px rgba(255,215,0,.7)}
+  button{width:100%;padding:15px;border:none;border-radius:999px;font-size:19px;font-weight:800;cursor:pointer;color:#201400;background:linear-gradient(90deg,#ffd700,#ff8c00);box-shadow:0 8px 24px rgba(255,140,0,.45);transition:transform .2s}
+  button:hover{transform:scale(1.03)}
+  body.pink button{color:#fff;background:linear-gradient(90deg,#ff69b4,#ff1493);box-shadow:0 8px 24px rgba(255,20,147,.5)}
+  #wish{display:none;animation:pop .7s ease both}
+  @keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+  .year{font-size:clamp(56px,14vw,96px);font-weight:900;color:#ffd700;text-shadow:0 0 30px rgba(255,215,0,.9)}
+  body.pink .year{color:#ff8fc7;text-shadow:0 0 30px rgba(255,105,180,1)}
+  .msg{margin-top:16px;font-size:clamp(19px,4.5vw,24px);font-weight:600}
+  .hint{margin-top:18px;font-size:14px;opacity:.85}
+  .err{color:#ff9aa5;min-height:22px;margin-top:10px;font-weight:700}
+  .hearts{font-size:30px;letter-spacing:6px;margin-top:12px}
 </style>
 </head>
 <body>
 <canvas id="fw"></canvas>
-<header>🎆 Raj New Year 🎆</header>
+<header>Raj New Year</header>
 <main>
-  <section class="card" id="ask">
-    <div class="emoji">🎆✨🎇</div>
-    <h1>Happy New Year!</h1>
-    <p>Apna naam likho, phir dekho tumhare liye khaas wish 👇</p>
-    <input id="name" type="text" placeholder="Apna naam likho..." autocomplete="off">
-    <button id="go">✨ Wish Dekho ✨</button>
+  <section class="card" id="start">
+    <div class="emoji">🎆✨🎉</div>
+    <h1>Naya Saal Aa Gaya!</h1>
+    <p>Apna naam likho aur New Year ka surprise dekho — aatishbaazi ke saath!</p>
+    <input id="name" type="text" placeholder="Apna naam likho..." autocomplete="name">
+    <button id="go">Surprise Dekho 🎇</button>
     <div class="err" id="err"></div>
   </section>
   <section class="card" id="wish">
-    <div class="emoji" id="wEmoji">🎆</div>
+    <div class="emoji">🥳🎆</div>
     <div class="year">2027</div>
-    <h1 id="wTitle">Happy New Year!</h1>
-    <p class="msg" id="wMsg"></p>
-    <div class="hearts" id="wHearts"></div>
-    <p class="hint">👆 Screen par kahin bhi tap karo — aatishbaazi chalegi!</p>
+    <h1 id="wishTitle">Happy New Year!</h1>
+    <p class="msg" id="wishMsg"></p>
+    <div class="hearts" id="hearts"></div>
+    <p class="hint">Screen par kahin bhi tap / click karo — aatishbaazi chalegi! 🎇</p>
   </section>
 </main>
-<footer>✨ Made by Raj ✨</footer>
 <script>
-const c=document.getElementById('fw'),x=c.getContext('2d');
-let W,H,rockets=[],parts=[],running=false,pink=false;
-function resize(){W=c.width=innerWidth;H=c.height=innerHeight}
+const canvas=document.getElementById('fw'),ctx=canvas.getContext('2d');
+let W,H,particles=[],rockets=[];
+const normalColors=['#ffd700','#ff8c00','#ff1493','#00e5ff','#7CFC00','#ff4500','#ffffff'];
+const pinkColors=['#ffb6d9','#ff69b4','#ff1493','#ffc0cb','#fff0f5','#ff8fc7'];
+let pink=false;
+function resize(){W=canvas.width=innerWidth;H=canvas.height=innerHeight}
 addEventListener('resize',resize);resize();
-const colors=()=>pink?['#ff69b4','#ff1493','#ffb6d9','#fff','#ff8fc7']:['#ffd700','#ff5252','#7dd3fc','#a7f3d0','#f0abfc','#fff'];
-function launch(tx,ty){rockets.push({x:tx??Math.random()*W,y:H,ty:ty??(H*0.15+Math.random()*H*0.35),vy:-(9+Math.random()*4),col:colors()[Math.floor(Math.random()*colors().length)]})}
-function explode(r){for(let i=0;i<90;i++){const a=Math.random()*Math.PI*2,s=Math.random()*5.5+1;parts.push({x:r.x,y:r.y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:60+Math.random()*40,col:Math.random()<.7?r.col:colors()[Math.floor(Math.random()*colors().length)]})}}
-function loop(){if(!running)return;x.fillStyle=pink?'rgba(42,7,22,.18)':'rgba(9,10,15,.18)';x.fillRect(0,0,W,H);
- if(Math.random()<0.06)launch();
- rockets=rockets.filter(r=>{r.y+=r.vy;x.fillStyle=r.col;x.beginPath();x.arc(r.x,r.y,3,0,7);x.fill();if(r.y<=r.ty){explode(r);return false}return true});
- parts=parts.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.045;p.life--;x.globalAlpha=Math.max(p.life/80,0);x.fillStyle=p.col;x.beginPath();x.arc(p.x,p.y,2.2,0,7);x.fill();x.globalAlpha=1;return p.life>0});
- requestAnimationFrame(loop)}
-function startFireworks(){if(running)return;running=true;for(let i=0;i<6;i++)setTimeout(()=>launch(),i*220);loop()}
-addEventListener('pointerdown',e=>{if(running)launch(e.clientX,e.clientY)});
+function launch(x){rockets.push({x:x??Math.random()*W,y:H,vy:-(9+Math.random()*5),targetY:80+Math.random()*H*0.45})}
+function explode(x,y){const colors=pink?pinkColors:normalColors;for(let i=0;i<90;i++){const a=Math.random()*Math.PI*2,s=1+Math.random()*6;particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:60+Math.random()*50,max:110,color:colors[Math.floor(Math.random()*colors.length)],size:2+Math.random()*3})}}
+function tick(){ctx.fillStyle=pink?'rgba(42,7,22,0.18)':'rgba(9,10,15,0.18)';ctx.fillRect(0,0,W,H);
+  rockets=rockets.filter(r=>{r.y+=r.vy;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(r.x,r.y,3,0,7);ctx.fill();if(r.y<=r.targetY){explode(r.x,r.y);return false}return true});
+  particles=particles.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=0.05;p.vx*=0.99;p.life--;ctx.globalAlpha=Math.max(p.life/p.max,0);ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,7);ctx.fill();ctx.globalAlpha=1;return p.life>0});
+  requestAnimationFrame(tick)}
+tick();
+setInterval(()=>launch(),900);launch();setTimeout(launch,300);setTimeout(launch,650);
+addEventListener('pointerdown',e=>{launch(e.clientX)});
+const nameInput=document.getElementById('name'),err=document.getElementById('err');
 function showWish(){
- const raw=document.getElementById('name').value.trim();
- if(!raw){document.getElementById('err').textContent='Pehle apna naam likho 😊';return}
- const name=raw.charAt(0).toUpperCase()+raw.slice(1);
- const isAvni=raw.toLowerCase().includes('avni');
- pink=isAvni;
- document.body.classList.toggle('pink',isAvni);
- document.getElementById('ask').style.display='none';
- document.getElementById('wish').style.display='block';
- if(isAvni){
-  document.getElementById('wEmoji').textContent='💖🌸💖';
-  document.getElementById('wTitle').textContent='Happy New Year, Avni! 💕';
-  document.getElementById('wMsg').textContent='Avni, naya saal tumhare liye phoolon jaisa khilta rahe 🌸 Tumhari muskurahat hamesha aise hi chamakti rahe, aur har din tumhare liye ek nayi khushi lekar aaye. Tum bahut khaas ho! 💖';
-  document.getElementById('wHearts').textContent='💗 💖 💗 💖 💗';
- }else{
-  document.getElementById('wEmoji').textContent='🎆🔥🎇';
-  document.getElementById('wTitle').textContent='Happy New Year, '+name+'! 🎉';
-  document.getElementById('wMsg').textContent=name+' bhai, naya saal dhamakedaar ho! 🔥 Mehnat rang laaye, paisa aur success dono milein, aur party pakki! 🥳💪';
-  document.getElementById('wHearts').textContent='🔥 🎉 🔥 🎉 🔥';
- }
- startFireworks();
+  const name=nameInput.value.trim();
+  if(!name){err.textContent='Pehle apna naam to likho 😄';nameInput.focus();return}
+  err.textContent='';
+  pink=name.toLowerCase()==='avni';
+  document.body.classList.toggle('pink',pink);
+  document.getElementById('start').style.display='none';
+  const wish=document.getElementById('wish');wish.style.display='block';
+  if(pink){
+    document.getElementById('wishTitle').textContent='Happy New Year, Avni! 💖';
+    document.getElementById('wishMsg').textContent='Avni, tumhare liye naya saal gulabon jaisa khile — har din pink, har pal khaas. Happy New Year! 🌸💗';
+    document.getElementById('hearts').textContent='💖💗💓💞💕';
+  }else{
+    document.getElementById('wishTitle').textContent='Happy New Year, '+name+'! 🎉';
+    document.getElementById('wishMsg').textContent='Happy New Year bhai, naya saal mast jaaye, jo socha na ho paye 😂';
+    document.getElementById('hearts').textContent='🎆🎇✨🥳';
+  }
+  for(let i=0;i<8;i++)setTimeout(()=>launch(),i*220);
 }
 document.getElementById('go').addEventListener('click',showWish);
-document.getElementById('name').addEventListener('keydown',e=>{if(e.key==='Enter')showWish()});
+nameInput.addEventListener('keydown',e=>{if(e.key==='Enter')showWish()});
 </script>
 </body>
 </html>
