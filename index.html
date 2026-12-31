@@ -40,20 +40,20 @@
 <header>Raj New Year</header>
 <main>
   <section class="card" id="start">
-    <div class="emoji">🎆✨🎉</div>
+    <div class="emoji">🎆</div>
     <h1>Ek Surprise Hai!</h1>
-    <p>Apna naam likho, phir dekho aatishbaazi ke saath tumhare liye khaas New Year wish khulegi ✨</p>
+    <p>Apna naam likho, phir dekho aatishbaazi ke saath tumhare liye khaas New Year wish khulegi</p>
     <input id="name" type="text" placeholder="Tumhara naam..." autocomplete="name">
-    <button id="go">🎆 Surprise Kholo</button>
+    <button id="go">Surprise Kholo</button>
     <div class="err" id="err"></div>
   </section>
   <section class="card" id="wish">
-    <div class="emoji">🥳🎆</div>
+    <div class="emoji">🎉</div>
     <h1 id="wishTitle">Happy New Year!</h1>
     <div class="year">2027</div>
     <p class="msg" id="wishMsg"></p>
     <div class="hearts" id="hearts"></div>
-    <p class="hint">Screen par kahin bhi tap karo — aur aatishbaazi hogi! 🎆</p>
+    <p class="hint">Screen par kahin bhi tap karo — aur aatishbaazi hogi!</p>
   </section>
 </main>
 <footer>Made by Raj</footer>
@@ -73,24 +73,24 @@ function tick(){ctx.fillStyle=pink?'rgba(42,7,22,0.18)':'rgba(9,10,15,0.18)';ctx
   requestAnimationFrame(tick)}
 tick();
 setInterval(()=>launch(),900);launch();setTimeout(launch,300);setTimeout(launch,650);
-addEventListener('pointerdown',e=>{launch(e.clientX)});
+addEventListener('pointerdown',e=>{explode(e.clientX,e.clientY)});
 const nameInput=document.getElementById('name'),err=document.getElementById('err');
 function showWish(){
   const name=nameInput.value.trim();
-  if(!name){err.textContent='Pehle apna naam to likho 😄';nameInput.focus();return}
+  if(!name){err.textContent='Pehle apna naam to likho';nameInput.focus();return}
   err.textContent='';
-  pink=name.toLowerCase()==='avni';
+  const first=name.toLowerCase().split(' ')[0];const girlNames=['aarohi','aarti','aisha','akansha','akanksha','alisha','amisha','ananya','anjali','ankita','anushka','aradhya','ayesha','bhavna','deepika','diya','divya','gauri','hema','isha','ishita','janhvi','janvi','jiya','kajal','kanika','karishma','kavita','kavya','khushi','kirti','komal','kriti','lakshmi','lavanya','laxmi','mahi','manisha','meera','megha','misha','muskan','naina','namita','nandini','neha','nidhi','nikita','nisha','pallavi','pari','payal','pooja','prachi','pragya','pranjal','prerna','priya','priyanka','puja','rachna','radha','rakhi','rani','rashmi','richa','riya','ritu','ruhi','sakshi','saloni','samiksha','sanjana','sara','sarah','sarita','seema','shalini','shikha','shilpa','shivani','shreya','shruti','simran','sita','sneha','sonali','sonam','sonia','srishti','sudha','suman','sunita','surbhi','swati','tanisha','tanvi','tanya','taruna','trupti','uma','vaishnavi','vandana','varsha','vidya','vijaya','vinita','yashika'];const isAvni=first==='avni';pink=isAvni||girlNames.includes(first);
   document.body.classList.toggle('pink',pink);
   document.getElementById('start').style.display='none';
   const wish=document.getElementById('wish');wish.style.display='block';
-  if(pink){
-    document.getElementById('wishTitle').textContent='Happy New Year, Avni! 💖';
-    document.getElementById('wishMsg').textContent='Avni, tumhare liye naya saal gulabon jaisa khile — har din pink, har pal khaas. Happy New Year! 🌸💗';
-    document.getElementById('hearts').textContent='💖💗💓💞💕';
-  }else{
+  if(isAvni){
+    document.getElementById('wishTitle').textContent='Happy New Year, Avni!';
+    document.getElementById('wishMsg').textContent='Avni, tumhare liye naya saal gulabon jaisa khile — har din pink, har pal khaas. Happy New Year!';
+    document.getElementById('hearts').textContent='';
+  }else if(pink){document.getElementById('wishTitle').textContent='Happy New Year, '+name+'!';document.getElementById('wishMsg').textContent=name+', tumhare liye naya saal phoolon jaisa khile — har din khushi, har pal muskurahat. Happy New Year!';document.getElementById('hearts').textContent='';}else{
     document.getElementById('wishTitle').textContent='Happy New Year, '+name+'!';
-    document.getElementById('wishMsg').textContent='Happy New Year bhai, naya saal mast jaaye, jo socha na ho paye 😂';
-    document.getElementById('hearts').textContent='🎆🎇✨🥳';
+    document.getElementById('wishMsg').textContent='Happy New Year bhai, naya saal mast jaaye, jo socha na ho paye';
+    document.getElementById('hearts').textContent='';
   }
   for(let i=0;i<8;i++)setTimeout(()=>launch(),i*220);
 }
